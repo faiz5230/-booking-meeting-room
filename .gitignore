@@ -1,0 +1,10 @@
+/.idea
+/.vscode
+/storage/*.key
+/vendor
+/node_modules
+.env
+.env.backup
+.phpunit.result.cache
+.DS_Store
+Thumbs.db
